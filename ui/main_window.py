@@ -58,7 +58,7 @@ class MainWindow(QMainWindow):
 
     # para conectar con otra ventana
     def open_test(self):
-        from ui.test_window import TestWindow
-        self.test_window = TestWindow()
-        self.test_window.show()
+        from ui.evaluator_form import EvaluatorForm
+        self.form = EvaluatorForm()
+        self.form.show()
         self.close()
